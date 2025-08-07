@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("background.jpg"); /* Image should be in same folder */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: white;
+}
+
+.container {
+  background-color: rgba(0, 0, 0, 0.6); /* translucent black background */
+  padding: 20px;
+  max-width: 600px;
+  margin: 100px auto;
+  border-radius: 10px;
+}
